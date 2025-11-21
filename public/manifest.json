@@ -1,0 +1,29 @@
+{
+    "name": "Varanam Veliyaedu",
+    "short_name": "Varanam",
+    "description": "வண்ணங்களை கற்றுக்கொள்வோம் - Learn Colors in Tamil & English",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#3b82f6",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "/icon-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "education",
+        "kids"
+    ],
+    "lang": "ta-IN"
+}
